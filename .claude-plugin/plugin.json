@@ -5,7 +5,7 @@
   "description": "Make padel reels from your Vibra Clips with Claude: find your best moments, learn from what's trending on Vibra Radar, and cut 9:16 reels ready for Instagram.",
   "author": {
     "name": "Vibra Padel",
-    "url": "https://vibrapadel.vercel.app"
+    "url": "https://vibrapadel.uk"
   },
   "homepage": "https://github.com/JJLittlemore15/vibra-claude-plugin",
   "repository": "https://github.com/JJLittlemore15/vibra-claude-plugin",
@@ -20,5 +20,5 @@
     "mcp"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://www.vibrapadel.shop/vibrapolicies"
+  "privacyPolicyUrl": "https://vibrapadel.uk/policies.html"
 }
