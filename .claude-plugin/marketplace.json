@@ -1,5 +1,5 @@
 {
-  "name": "vibra",
+  "name": "vibra-padel",
   "description": "Vibra's Claude Code plugins for padel creators.",
   "owner": {
     "name": "Vibra",
@@ -7,10 +7,10 @@
   },
   "plugins": [
     {
-      "name": "vibra",
+      "name": "vibra-padel",
       "source": "./",
       "description": "Make padel reels from your Vibra Clips with Claude: find your best moments, learn from what's trending on Vibra Radar, and cut 9:16 reels ready for Instagram.",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "category": "productivity",
       "tags": [
         "padel",

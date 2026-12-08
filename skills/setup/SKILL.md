@@ -9,13 +9,13 @@ Walk the user through these checks in order, briefly. Report each as done / need
 
 ## 1. Sign in to Vibra
 
-The plugin adds a remote MCP server called `vibra` (shown in `/mcp` as `plugin:vibra:vibra`).
+The plugin adds a remote MCP server called `vibra` (shown in `/mcp` as `plugin:vibra-padel:vibra`).
 Try calling `list_my_labels` (full name `mcp__plugin_vibra_vibra__list_my_labels`).
 
 - **Works** - the user is signed in. Say how many labels they have (names are fine to show).
 - **Tool not available, or an auth / "needs authentication" error** - tell the user:
   1. Type `/mcp` and press Enter.
-  2. Choose **plugin:vibra:vibra** and pick **Authenticate**.
+  2. Choose **plugin:vibra-padel:vibra** and pick **Authenticate**.
   3. A browser page from Vibra opens. Tap **Continue with Apple** (an account made with Sign in
      with Apple, including Hide My Email), or enter the email you use in the Vibra app and the 6-digit
      code Vibra emails. Then press **Allow**.
@@ -50,5 +50,5 @@ Reels are cut locally with ffmpeg. Run `ffmpeg -version` and `ffprobe -version` 
 ## 4. Finish
 
 Summarise what is ready and suggest a first ask, for example:
-- "Make me a 20-second reel of my best points this week" (`/vibra:make-reel`)
-- "Brainstorm reels from what's trending on Vibra Radar" (`/vibra:brainstorm-reels`)
+- "Make me a 20-second reel of my best points this week" (`/vibra-padel:make-reel`)
+- "Brainstorm reels from what's trending on Vibra Radar" (`/vibra-padel:brainstorm-reels`)

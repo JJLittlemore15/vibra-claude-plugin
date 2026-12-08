@@ -11,9 +11,9 @@ yourself.
 
 | | |
 |---|---|
-| `/vibra:setup` | Sign in to Vibra, check everything works, check ffmpeg |
-| `/vibra:make-reel` | Pick clips, download them, cut a 9:16 H.264/AAC mp4 |
-| `/vibra:brainstorm-reels` | Five reel ideas built from your clips and what's trending on Vibra Radar |
+| `/vibra-padel:setup` | Sign in to Vibra, check everything works, check ffmpeg |
+| `/vibra-padel:make-reel` | Pick clips, download them, cut a 9:16 H.264/AAC mp4 |
+| `/vibra-padel:brainstorm-reels` | Five reel ideas built from your clips and what's trending on Vibra Radar |
 
 You don't have to type the commands - just ask in plain words and Claude picks the right one.
 
@@ -25,7 +25,7 @@ You don't have to type the commands - just ask in plain words and Claude picks t
 - [Claude Code](https://code.claude.com) in a terminal, or the Code tab of the Claude desktop app
   (a local session on your computer - plugins don't run in cloud sessions)
 - A Vibra account with some clips
-- [ffmpeg](https://ffmpeg.org) - on a Mac `brew install ffmpeg`, on Windows `winget install ffmpeg`. `/vibra:setup` checks for it and
+- [ffmpeg](https://ffmpeg.org) - on a Mac `brew install ffmpeg`, on Windows `winget install ffmpeg`. `/vibra-padel:setup` checks for it and
   asks before installing anything.
 
 ## Install
@@ -34,14 +34,14 @@ In Claude Code, run:
 
 ```
 /plugin marketplace add JJLittlemore15/vibra-claude-plugin
-/plugin install vibra@vibra
+/plugin install vibra-padel@vibra-padel
 ```
 
 Or from a terminal:
 
 ```bash
 claude plugin marketplace add JJLittlemore15/vibra-claude-plugin
-claude plugin install vibra@vibra
+claude plugin install vibra-padel@vibra-padel
 ```
 
 Then run `/reload-plugins` (or restart Claude Code).
@@ -53,9 +53,9 @@ under **Plugins**.
 
 ## Sign in
 
-Run `/vibra:setup`, or do it by hand:
+Run `/vibra-padel:setup`, or do it by hand:
 
-1. Type `/mcp`, choose **plugin:vibra:vibra**, then **Authenticate**.
+1. Type `/mcp`, choose **plugin:vibra-padel:vibra**, then **Authenticate**.
 2. A Vibra page opens in your browser. Tap **Continue with Apple** (or enter the email you use in
    the app, then the 6-digit code Vibra emails you), and press **Allow**.
 3. Back in Claude Code you're connected. Sign out any time from `/mcp`.
@@ -86,11 +86,11 @@ Finished reels are saved under `./vibra-reels/<date>-<name>/` in the folder you 
 ## Troubleshooting
 
 - **Vibra tools missing or "needs authentication"** - run `/mcp` and authenticate
-  `plugin:vibra:vibra`.
+  `plugin:vibra-padel:vibra`.
 - **Server shows as failed** - run `/reload-plugins` or restart Claude Code, then `/mcp` again.
 - **ffmpeg "Library not loaded" on a Mac** - `brew update && brew upgrade ffmpeg`.
 - **Update the plugin** - `claude plugin marketplace update vibra` then
-  `claude plugin update vibra@vibra`.
+  `claude plugin update vibra-padel@vibra-padel`.
 
 ## License
 

@@ -8,8 +8,8 @@ argument-hint: "[optional focus, e.g. this week's matches or funny moments]"
 
 The Vibra tools come from this plugin's `vibra` MCP server (full names
 `mcp__plugin_vibra_vibra__<tool>`) and are read-only. If they are missing or say the user is not
-signed in, tell the user to run `/mcp`, choose `plugin:vibra:vibra` and sign in (or run
-`/vibra:setup`), then stop.
+signed in, tell the user to run `/mcp`, choose `plugin:vibra-padel:vibra` and sign in (or run
+`/vibra-padel:setup`), then stop.
 
 Focus from the user (may be empty): $ARGUMENTS
 
@@ -35,7 +35,7 @@ Focus from the user (may be empty): $ARGUMENTS
 5. If the user has too few clips for five distinct ideas, say so and propose as many as their
    clips genuinely support, plus what to film or label next time.
 6. Ask which idea to make (or what to change). When they choose, hand off to the `make-reel`
-   skill (`/vibra:make-reel`) with the chosen clips, order, length and caption choice already
+   skill (`/vibra-padel:make-reel`) with the chosen clips, order, length and caption choice already
    filled in, so it does not ask again.
 
 Never post or share anything.

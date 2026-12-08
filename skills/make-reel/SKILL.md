@@ -12,7 +12,7 @@ recorded and marked in Vibra. The Vibra tools come from the `vibra` MCP server o
 post anything in Vibra.
 
 If no Vibra tool is available, or a tool says the user is not signed in, stop and tell the user
-to run `/mcp`, choose `plugin:vibra:vibra` and sign in (or run `/vibra:setup`). Do not guess clips.
+to run `/mcp`, choose `plugin:vibra-padel:vibra` and sign in (or run `/vibra-padel:setup`). Do not guess clips.
 
 Request from the user (may be empty): $ARGUMENTS
 
